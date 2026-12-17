@@ -2,8 +2,8 @@
 
 ## ⚒️ Tools Used
 - Microsoft Excel
-- Tableau
-- Google Sheets
+- Power Bi
+- SQL
 
 ## 📈 Project Overview
 This project analyzes the monthly sales performance of individual products and product segments across different countries for a food production company.
